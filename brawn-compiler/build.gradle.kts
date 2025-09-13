@@ -10,3 +10,11 @@ dependencies {
 
     implementation(project(":brawn-annotation"))
 }
+
+publishing {
+    publications {
+        create<MavenPublication>("maven") {
+            from(components["java"])
+        }
+    }
+}
